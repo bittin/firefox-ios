@@ -1,0 +1,36 @@
+/* Button that cancels deleting or ungrouping a tab group and dismisses the dialogue window. */
+"TabGroups.Cancel.v163" = "Zrušit";
+
+/* Tab selection mode. Button that opens a menu with an action to close all selected tabs. */
+"TabGroups.CloseSelectionButton.v163" = "Zavřít";
+
+/* VoiceOver label for the blue color swatch in the tab group color picker. */
+"TabGroups.ColorNames.Blue.v163" = "Modrá";
+
+/* VoiceOver label for the cyan color swatch in the tab group color picker. */
+"TabGroups.ColorNames.Cyan.v163" = "Azurová";
+
+/* VoiceOver label for the default, no-color option in the tab group color picker. */
+"TabGroups.ColorNames.Default.v163" = "Výchozí, bez barvy";
+
+/* VoiceOver label for the gray color swatch in the tab group color picker. */
+"TabGroups.ColorNames.Gray.v163" = "Šedivá";
+
+/* VoiceOver label for the green color swatch in the tab group color picker. */
+"TabGroups.ColorNames.Green.v163" = "Zelená";
+
+/* VoiceOver label for the orange color swatch in the tab group color picker. */
+"TabGroups.ColorNames.Orange.v163" = "Oranžová";
+
+/* Item in tab group management menu. Destructive action that deletes the tab group and closes its tabs. */
+"TabGroups.DeleteGroup.v163" = "Smazat";
+
+/* VoiceOver label for the wallet icon option in the tab group icon picker. */
+"TabGroups.IconNames.Wallet.v163" = "Peněženka";
+
+/* Tab selection mode - Button to batch move the selected tabs to another group. When tapped, opens the group selection menu. */
+"TabGroups.MoveSelectionButton.v163" = "Přesunout";
+
+/* Tab context menu item. Opens a secondary menu that allows the user to choose the tab group to which the selected tab will be moved. */
+"TabGroups.MoveTab.v163" = "Přesunout panel";
+
